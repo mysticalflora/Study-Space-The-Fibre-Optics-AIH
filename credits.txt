@@ -1,0 +1,16 @@
+Made by: The Fibre Optics
+Members: Faraz Nabi, Farhan Zaman
+Planning: Farhan Zaman
+Web, Layout and Color Design: Farhan Zaman
+Programming: Faraz Nabi
+Troubleshooting and debugging: Faraz Nabi
+
+
+
+
+HTML and CSS code mostly written by AI and debugged by members.
+Theme 1 and Theme 2 image from Reddit
+Theme 3 image from Steam workshop
+Timer guy character and alarm sound from Deltarune by Toby Fox
+Sample PDFs in "Materials" tab from Pearson Edexcel
+Determination font by anonymous-1438277, CC BY 3.0 (http://creativecommons.org/licenses/by/3.0/)

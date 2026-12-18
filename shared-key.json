@@ -1,0 +1,9 @@
+{
+  "provider": "groq",
+  "keys": {
+    "groq": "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"
+  },
+  "models": {
+    "groq": "openai/gpt-oss-120b"
+  }
+}
